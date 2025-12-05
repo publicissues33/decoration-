@@ -1,0 +1,582 @@
+:root {
+    --primary-color: #59baf3;
+    --secondary-color: #30c0c2;
+    --background-color: #f8fafc;
+    --text-color: #454747;
+    --light-text-color: #fff;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 12px rgba(249, 243, 243, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Noto Sans TC', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.main-header {
+    background: linear-gradient(90deg, #f1f3f3 0%, #eaecec 100%);
+    color: var(--light-text-color);
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(208, 216, 206, 0.505);
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #5b8def;
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.main-nav li {
+    margin: 0;
+}
+
+.main-nav a {
+    color: var(--light-text-color);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.main-nav li:nth-child(1) a {
+    background-color: #22c55e;
+}
+
+.main-nav li:nth-child(2) a {
+    background-color: #3b82f6;
+}
+
+.main-nav li:nth-child(3) a {
+    background-color: #f59e0b;
+}
+
+.main-nav li:nth-child(4) a {
+    background-color: #a855f7;
+}
+
+.main-nav a:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.buy-now {
+    background-color: #fff;
+    color: var(--primary-color);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.buy-now:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('hero-bg.webp');
+    background-size: cover;
+    background-position: center;
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 120px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 650px;
+    position: relative;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('情境19.jpg') center/cover no-repeat;
+    opacity: 0.45;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+}
+
+.hero-content .tag {
+    background-color: rgba(115, 101, 218, 0.6);
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    display: inline-block;
+    backdrop-filter: blur(10px);
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-content > p:first-of-type {
+    font-size: 26px;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.hero-content .quote {
+    font-style: italic;
+    font-size: 17px;
+    margin-bottom: 35px;
+    opacity: 0.95;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-buttons .btn-primary {
+    background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+    color: var(--light-text-color);
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-buttons .btn-secondary {
+    background-color: transparent;
+    color: var(--light-text-color);
+    border: 2px solid var(--light-text-color);
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-buttons .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(236, 72, 153, 0.4);
+}
+
+.hero-buttons .btn-secondary:hover {
+    background-color: rgba(89, 88, 88, 0.15);
+    transform: translateY(-3px);
+}
+
+/* General Section Styling */
+section {
+    padding: 80px 20px;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-align: center;
+}
+
+section h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: var(--text-color);
+    font-weight: 600;
+    text-align: center;
+}
+
+section > .container > p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #787777;
+}
+
+/* Product Value Section */
+.section-product-value {
+    background-color: #f3f5f5;
+}
+
+.section-product-value .value-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.value-item {
+    background-color: #f8f6f6;
+    padding: 35px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.value-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(18, 17, 17, 0.15);
+}
+
+.value-item h4 {
+    font-size: 22px;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.value-item p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.value-item p:last-child {
+    margin-bottom: 0;
+}
+
+/* 統一 value-card 圖片尺寸，移除內聯 style 後由此處控制 */
+.value-item img {
+    width: 100%;
+    height: 140px; /* 縮小：桌機預設高度 */
+    max-width: 260px; /* 縮小可視寬度 */
+    margin: 0 auto 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #d0d0d0;
+    object-fit: cover;
+    display: block;
+    transition: all 200ms ease;
+}
+
+/* 手機上適度縮小圖片高度以保持版面 */
+@media (max-width: 768px) {
+    .value-item img {
+        height: 120px;
+        max-width: 100%;
+    }
+}
+
+/* 可單獨調整第一張圖片的大小，使用 CSS 變數以便快速修改 */
+.value-item img.first-img {
+    /* 只要改這兩個變數就能調整第一張圖尺寸 */
+    height: var(--first-img-height, 220px);
+    max-width: var(--first-img-max-width, 360px);
+}
+
+@media (max-width: 768px) {
+    .value-item img.first-img {
+        height: var(--first-img-height-mobile, 180px);
+        max-width: 100%;
+    }
+}
+
+/* 針對跨物種圖片微調：往上偏移，手機上縮小偏移量 */
+.value-item img.lift-up {
+    /* 調整圖片內部裁切位置，將主要內容往上顯示，但不移動整個卡片 */
+    object-position: center 15%;
+}
+
+@media (max-width: 768px) {
+    .value-item img.lift-up {
+        object-position: center 15%;
+    }
+}
+
+/* 一長條（水平條列）樣式：將 value-grid 變成可左右滾動的長條 */
+.value-grid.value-strip {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    padding: 12px 6px 20px 6px;
+    margin-top: 30px;
+    -webkit-overflow-scrolling: touch; /* 平滑滾動 */
+}
+
+.value-grid.value-strip .value-item {
+    min-width: 320px; /* 單一卡片可視寬度 */
+    flex: 0 0 320px; /* 固定寬度、不伸縮 */
+    text-align: center; /* 以置中呈現更像條列卡片 */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .value-grid.value-strip .value-item {
+        min-width: 260px;
+        flex: 0 0 260px;
+    }
+}
+
+/* 特別處理：不要裁切（完整顯示）指定圖片 */
+.value-item img.no-crop {
+    object-fit: contain; /* 顯示整張圖，不裁切 */
+    height: auto;        /* 讓高度自適應，避免強制裁切 */
+    max-height: 240px;   /* 上限高度，避免過長影響版面（縮小） */
+    width: auto;         /* 依比例縮放 */
+    max-width: 100%;
+    margin: 0 auto 18px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .value-item img.no-crop {
+        max-height: 160px;
+    }
+}
+
+/* 直列樣式：將 value-card 直向堆疊，桌機置中、手機可填滿寬度 */
+.value-grid.value-column {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 30px;
+    align-items: center; /* 使卡片置中 */
+}
+
+.value-grid.value-column .value-item {
+    width: 100%;
+    max-width: 900px; /* 與原來的 max-width 保持一致感 */
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .value-grid.value-column {
+        padding: 0 6px;
+        gap: 18px;
+    }
+
+    .value-grid.value-column .value-item {
+        max-width: 100%;
+        padding-left: 18px; /* 保持內距 */
+        padding-right: 18px;
+    }
+}
+
+/* Tech Advantage Section */
+.section-tech-advantage {
+    background-color: #e2e8f0;
+}
+
+.section-tech-advantage .container {
+    max-width: 1200px;
+}
+
+.section-tech-advantage table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 40px;
+    background-color: #fff;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.section-tech-advantage th,
+.section-tech-advantage td {
+    padding: 18px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 15px;
+}
+
+.section-tech-advantage th {
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    font-weight: 600;
+}
+
+.section-tech-advantage tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.section-tech-advantage tbody tr:hover {
+    background-color: #f0f9ff;
+}
+
+.section-tech-advantage h4 {
+    font-size: 24px;
+    color: var(--text-color);
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* User Testimonial Section */
+.section-user-testimonial {
+    background-color: #fff;
+}
+
+.section-user-testimonial .testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.testimonial-item {
+    background-color: #fff;
+    padding: 35px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    font-style: italic;
+    color: #3c3838;
+    transition: all 0.3s ease;
+}
+
+.testimonial-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-item p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Commitment Section */
+.section-commitment {
+    background: linear-gradient(90deg, #08fafa 0%, #09f1f1 100%);
+    color: var(--light-text-color);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.section-commitment h2 {
+    color: var(--light-text-color);
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.section-commitment p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content > p:first-of-type {
+        font-size: 20px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+    section h3 {
+        font-size: 24px;
+    }
+
+    .value-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .section-tech-advantage table {
+        font-size: 13px;
+    }
+
+    .section-tech-advantage th,
+    .section-tech-advantage td {
+        padding: 12px 8px;
+    }
+
+    .section-commitment h2 {
+        font-size: 32px;
+    }
+
+    .section-commitment p {
+        font-size: 18px;
+    }
+}
+
